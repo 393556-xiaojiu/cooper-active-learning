@@ -1,0 +1,8 @@
+name: "active_learning"
+title: "Lightweight Active Learning （轻量版主动学习）"
+description: "When a technical or tool task is genuinely stuck after checking memory and existing skills, search official docs and GitHub for a proven method, vet it, confirm with chan, verify the result, and record validated methods in the method library for reuse."
+category: "Productivity"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
